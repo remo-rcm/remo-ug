@@ -1,8 +1,9 @@
 name: remo-doc
 dependencies:
+  - python=3.10
   - sphinx
   - sphinxcontrib-bibtex
   - sphinxcontrib-jsmath
   - sphinx_rtd_theme
-  - readthedocs-sphinx-search
+    #  - readthedocs-sphinx-search
   - myst-parser
