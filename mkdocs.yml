@@ -1,4 +1,4 @@
-site_name: REMO User Guide and Technical Reference
+site_name: REMO User Guide and Scientific Documentation
 site_url: https://remo-rcm.github.io/remo-ug/
 repo_url: https://github.com/remo-rcm/remo-ug
 exclude_docs: |
@@ -16,6 +16,7 @@ hooks:
 theme:
   name: material
   language: en
+  logo: technical-reference/fig/REMO_logo.png
   favicon: technical-reference/fig/REMO_logo.png
   font:
     text: Source Sans 3
@@ -61,14 +62,13 @@ nav:
       - user-guide/index.md
       - REMO2020 Setup: user-guide/remo-2020.md
       - Installation: user-guide/installation.md
-      - Usage: user-guide/usage.md
       - Introduction: user-guide/introduction.md
-      - Model Dynamics: user-guide/dynamics.md
       - Authors: user-guide/authors.md
-  - Technical Reference:
+  - Scientific Documentation:
       - technical-reference/index.md
       - Preface: technical-reference/preface.md
       - Introduction: technical-reference/introduction.md
+      - Model Dynamics: technical-reference/dynamics.md
       - Architecture: technical-reference/architecture.md
       - Quick Start: technical-reference/quick_start.md
       - Preprocessing: technical-reference/preprocess.md
@@ -78,12 +78,9 @@ nav:
       - External Contributions:
           - technical-reference/externals.md
           - iMOVE: technical-reference/imove.md
-          - FESOM2: technical-reference/fesom2.md
           - FLake: technical-reference/flake.md
       - Appendix: technical-reference/appendix.md
       - REMO User Guide: technical-reference/remo_ug.md
-      - Markdown Examples: technical-reference/markdown-examples.md
-      - Legacy Sphinx Examples: technical-reference/syntax-examples.md
       - MISTRAL Tutorial:
           - technical-reference/tutorial.md
           - Preparation: technical-reference/mistral_preparation.md

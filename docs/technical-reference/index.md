@@ -1,5 +1,5 @@
-# Technical Reference
+# Scientific Documentation
 
 Detailed reference material for REMO architecture, model workflows, and scientific components.
 
-Start with the [architecture](architecture.md) and [quick-start guide](quick_start.md), or open the [preprocessing](preprocess.md), [run](model_run.md), and [postprocessing](postprocess.md) chapters directly.
+Start with [Model Dynamics](dynamics.md), the [architecture](architecture.md), or the [quick-start guide](quick_start.md). Workflow chapters cover [preprocessing](preprocess.md), [running](model_run.md), and [postprocessing](postprocess.md).

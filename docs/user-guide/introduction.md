@@ -1,3 +1,3 @@
 # Introduction
 
-This document should give a quick and comprehensive guide to installing and running the regional climate model (REMO). For a more comprehensive model description, please refer to the more detailled [scientic documentation](https://remo2-doc.readthedocs.io/).
+This guide introduces installation and running the regional climate model (REMO). For model dynamics, architecture, and scientific background, see the [Scientific Documentation](../technical-reference/index.md).

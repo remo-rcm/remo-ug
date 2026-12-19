@@ -1,6 +1,6 @@
 # REMO Documentation
 
-Combined User Guide and Technical Reference for REMO.
+Combined User Guide and Scientific Documentation for REMO.
 
 ## Build
 
